@@ -45,12 +45,12 @@ A ticket and its `TicketCreated` outbox event are committed in the same PostgreS
 
 ## API Endpoints
 
-| Method | Endpoint | Description |
-|---|---|---|
-| `GET` | `/health` | Service health check |
-| `POST` | `/api/v1/tickets` | Create a ticket and enqueue a `TicketCreated` event |
-| `GET` | `/api/v1/tickets/{ticket_id}` | Retrieve a ticket |
-| `GET` | `/api/v1/tickets/{ticket_id}/classification` | Retrieve the ticket classification |
+| Method | Endpoint                                     | Description                                         |
+| ------ | -------------------------------------------- | --------------------------------------------------- |
+| `GET`  | `/health`                                    | Service health check                                |
+| `POST` | `/api/v1/tickets`                            | Create a ticket and enqueue a `TicketCreated` event |
+| `GET`  | `/api/v1/tickets/{ticket_id}`                | Retrieve a ticket                                   |
+| `GET`  | `/api/v1/tickets/{ticket_id}/classification` | Retrieve the ticket classification                  |
 
 Interactive API documentation is available at:
 
